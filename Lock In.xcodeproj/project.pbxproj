@@ -1,0 +1,676 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 70;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		025E92652F3025AC001BA468 /* WidgetKit.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 025E92642F3025AC001BA468 /* WidgetKit.framework */; };
+		025E92672F3025AC001BA468 /* SwiftUI.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 025E92662F3025AC001BA468 /* SwiftUI.framework */; };
+		025E92782F3025AE001BA468 /* LockInWidgetsExtension.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = 025E92622F3025AC001BA468 /* LockInWidgetsExtension.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+		025E92832F3026FE001BA468 /* ActivityKit.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 025E92822F3026FE001BA468 /* ActivityKit.framework */; };
+		025E92842F30272B001BA468 /* PixelArtUtilities.swift in Sources */ = {isa = PBXBuildFile; fileRef = A1100008000000000000001 /* PixelArtUtilities.swift */; };
+		025E92882F302BBA001BA468 /* StatsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 025E92872F302BBA001BA468 /* StatsView.swift */; };
+		025E929E2F306906001BA468 /* GardenTheme.swift in Sources */ = {isa = PBXBuildFile; fileRef = 025E929D2F306906001BA468 /* GardenTheme.swift */; };
+		025E929F2F306906001BA468 /* GardenManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 025E929C2F306906001BA468 /* GardenManager.swift */; };
+		025E92A12F306917001BA468 /* GardenScene.swift in Sources */ = {isa = PBXBuildFile; fileRef = 025E92A02F306917001BA468 /* GardenScene.swift */; };
+		025E92A32F306AE6001BA468 /* Jersey15-Regular.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 025E92A22F306AE6001BA468 /* Jersey15-Regular.ttf */; };
+		025E92A42F306AE6001BA468 /* Jersey15-Regular.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 025E92A22F306AE6001BA468 /* Jersey15-Regular.ttf */; };
+		025E92A82F306E38001BA468 /* PixelFont.swift in Sources */ = {isa = PBXBuildFile; fileRef = 025E92A62F306E38001BA468 /* PixelFont.swift */; };
+		025E92A92F306E38001BA468 /* PixelButton.swift in Sources */ = {isa = PBXBuildFile; fileRef = 025E92A52F306E38001BA468 /* PixelButton.swift */; };
+		025E92AA2F306E38001BA468 /* PixelTimerDisplay.swift in Sources */ = {isa = PBXBuildFile; fileRef = 025E92A72F306E38001BA468 /* PixelTimerDisplay.swift */; };
+		0273A68C2F2EA9360092EEB2 /* Task.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0273A68A2F2EA9360092EEB2 /* Task.swift */; };
+		0273A68D2F2EA9360092EEB2 /* TaskManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0273A68B2F2EA9360092EEB2 /* TaskManager.swift */; };
+		0273A6902F2EA9410092EEB2 /* TaskListView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0273A68F2F2EA9410092EEB2 /* TaskListView.swift */; };
+		0273A6912F2EA9410092EEB2 /* TaskDetailView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0273A68E2F2EA9410092EEB2 /* TaskDetailView.swift */; };
+		0273A6932F2EB61F0092EEB2 /* TaskFormView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0273A6922F2EB61F0092EEB2 /* TaskFormView.swift */; };
+		0273A6992F2EB8240092EEB2 /* AnimatedGIFView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0273A6982F2EB8240092EEB2 /* AnimatedGIFView.swift */; };
+		0273A69D2F2EBA000092EEB2 /* background-garden.gif in Resources */ = {isa = PBXBuildFile; fileRef = 0273A69C2F2EBA000092EEB2 /* background-garden.gif */; };
+		A1000001000000000000001 /* LockInApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = A1100001000000000000001 /* LockInApp.swift */; };
+		A1000002000000000000001 /* WalkingProgressManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = A1100002000000000000001 /* WalkingProgressManager.swift */; };
+		A1000003000000000000001 /* GrowthEngine.swift in Sources */ = {isa = PBXBuildFile; fileRef = A1100003000000000000001 /* GrowthEngine.swift */; };
+		A1000004000000000000001 /* GardenState.swift in Sources */ = {isa = PBXBuildFile; fileRef = A1100004000000000000001 /* GardenState.swift */; };
+		A1000005000000000000001 /* WalkingTab.swift in Sources */ = {isa = PBXBuildFile; fileRef = A1100005000000000000001 /* WalkingTab.swift */; };
+		A1000006000000000000001 /* StatsTab.swift in Sources */ = {isa = PBXBuildFile; fileRef = A1100006000000000000001 /* StatsTab.swift */; };
+		A1000007000000000000001 /* GardenView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A1100007000000000000001 /* GardenView.swift */; };
+		A1000008000000000000001 /* PixelArtUtilities.swift in Sources */ = {isa = PBXBuildFile; fileRef = A1100008000000000000001 /* PixelArtUtilities.swift */; };
+		A1000009000000000000001 /* SetupInstructionsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A1100009000000000000001 /* SetupInstructionsView.swift */; };
+		A1000010000000000000001 /* GardenReminderIntent.swift in Sources */ = {isa = PBXBuildFile; fileRef = A1100010000000000000001 /* GardenReminderIntent.swift */; };
+		A1000011000000000000001 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = A1100011000000000000001 /* Assets.xcassets */; };
+		A1000012000000000000001 /* Preview Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = A1100012000000000000001 /* Preview Assets.xcassets */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		025E92762F3025AE001BA468 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = A1900001000000000000001 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 025E92612F3025AC001BA468;
+			remoteInfo = LockInWidgetsExtension;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		025E927D2F3025AE001BA468 /* Embed Foundation Extensions */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 13;
+			files = (
+				025E92782F3025AE001BA468 /* LockInWidgetsExtension.appex in Embed Foundation Extensions */,
+			);
+			name = "Embed Foundation Extensions";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
+
+/* Begin PBXFileReference section */
+		025E92622F3025AC001BA468 /* LockInWidgetsExtension.appex */ = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; includeInIndex = 0; path = LockInWidgetsExtension.appex; sourceTree = BUILT_PRODUCTS_DIR; };
+		025E92642F3025AC001BA468 /* WidgetKit.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = WidgetKit.framework; path = System/Library/Frameworks/WidgetKit.framework; sourceTree = SDKROOT; };
+		025E92662F3025AC001BA468 /* SwiftUI.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = SwiftUI.framework; path = System/Library/Frameworks/SwiftUI.framework; sourceTree = SDKROOT; };
+		025E92822F3026FE001BA468 /* ActivityKit.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = ActivityKit.framework; path = System/Library/Frameworks/ActivityKit.framework; sourceTree = SDKROOT; };
+		025E92872F302BBA001BA468 /* StatsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StatsView.swift; sourceTree = "<group>"; };
+		025E929C2F306906001BA468 /* GardenManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GardenManager.swift; sourceTree = "<group>"; };
+		025E929D2F306906001BA468 /* GardenTheme.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GardenTheme.swift; sourceTree = "<group>"; };
+		025E92A02F306917001BA468 /* GardenScene.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GardenScene.swift; sourceTree = "<group>"; };
+		025E92A22F306AE6001BA468 /* Jersey15-Regular.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "Jersey15-Regular.ttf"; sourceTree = "<group>"; };
+		025E92A52F306E38001BA468 /* PixelButton.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PixelButton.swift; sourceTree = "<group>"; };
+		025E92A62F306E38001BA468 /* PixelFont.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PixelFont.swift; sourceTree = "<group>"; };
+		025E92A72F306E38001BA468 /* PixelTimerDisplay.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PixelTimerDisplay.swift; sourceTree = "<group>"; };
+		0273A68A2F2EA9360092EEB2 /* Task.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Task.swift; sourceTree = "<group>"; };
+		0273A68B2F2EA9360092EEB2 /* TaskManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TaskManager.swift; sourceTree = "<group>"; };
+		0273A68E2F2EA9410092EEB2 /* TaskDetailView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TaskDetailView.swift; sourceTree = "<group>"; };
+		0273A68F2F2EA9410092EEB2 /* TaskListView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TaskListView.swift; sourceTree = "<group>"; };
+		0273A6922F2EB61F0092EEB2 /* TaskFormView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TaskFormView.swift; sourceTree = "<group>"; };
+		0273A6982F2EB8240092EEB2 /* AnimatedGIFView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AnimatedGIFView.swift; sourceTree = "<group>"; };
+		0273A69C2F2EBA000092EEB2 /* background-garden.gif */ = {isa = PBXFileReference; lastKnownFileType = image.gif; path = "background-garden.gif"; sourceTree = "<group>"; };
+		A1100001000000000000001 /* LockInApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LockInApp.swift; sourceTree = "<group>"; };
+		A1100002000000000000001 /* WalkingProgressManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WalkingProgressManager.swift; sourceTree = "<group>"; };
+		A1100003000000000000001 /* GrowthEngine.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GrowthEngine.swift; sourceTree = "<group>"; };
+		A1100004000000000000001 /* GardenState.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GardenState.swift; sourceTree = "<group>"; };
+		A1100005000000000000001 /* WalkingTab.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WalkingTab.swift; sourceTree = "<group>"; };
+		A1100006000000000000001 /* StatsTab.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StatsTab.swift; sourceTree = "<group>"; };
+		A1100007000000000000001 /* GardenView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GardenView.swift; sourceTree = "<group>"; };
+		A1100008000000000000001 /* PixelArtUtilities.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PixelArtUtilities.swift; sourceTree = "<group>"; };
+		A1100009000000000000001 /* SetupInstructionsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SetupInstructionsView.swift; sourceTree = "<group>"; };
+		A1100010000000000000001 /* GardenReminderIntent.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GardenReminderIntent.swift; sourceTree = "<group>"; };
+		A1100011000000000000001 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		A1100012000000000000001 /* Preview Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = "Preview Assets.xcassets"; sourceTree = "<group>"; };
+		A1100013000000000000001 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		A1200001000000000000001 /* Lock In.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "Lock In.app"; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
+		025E92792F3025AE001BA468 /* PBXFileSystemSynchronizedBuildFileExceptionSet */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				Info.plist,
+			);
+			target = 025E92612F3025AC001BA468 /* LockInWidgetsExtension */;
+		};
+		025E92862F30273A001BA468 /* PBXFileSystemSynchronizedBuildFileExceptionSet */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				TimerActivityAttributes.swift,
+			);
+			target = A1500001000000000000001 /* Lock In */;
+		};
+/* End PBXFileSystemSynchronizedBuildFileExceptionSet section */
+
+/* Begin PBXFileSystemSynchronizedRootGroup section */
+		025E92682F3025AC001BA468 /* LockInWidgets */ = {isa = PBXFileSystemSynchronizedRootGroup; exceptions = (025E92862F30273A001BA468 /* PBXFileSystemSynchronizedBuildFileExceptionSet */, 025E92792F3025AE001BA468 /* PBXFileSystemSynchronizedBuildFileExceptionSet */, ); explicitFileTypes = {}; explicitFolders = (); path = LockInWidgets; sourceTree = "<group>"; };
+/* End PBXFileSystemSynchronizedRootGroup section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		025E925F2F3025AC001BA468 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				025E92832F3026FE001BA468 /* ActivityKit.framework in Frameworks */,
+				025E92672F3025AC001BA468 /* SwiftUI.framework in Frameworks */,
+				025E92652F3025AC001BA468 /* WidgetKit.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		A1300001000000000000001 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		025E92632F3025AC001BA468 /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				025E92822F3026FE001BA468 /* ActivityKit.framework */,
+				025E92642F3025AC001BA468 /* WidgetKit.framework */,
+				025E92662F3025AC001BA468 /* SwiftUI.framework */,
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+		A1400001000000000000001 = {
+			isa = PBXGroup;
+			children = (
+				A1400002000000000000001 /* Lock In */,
+				025E92682F3025AC001BA468 /* LockInWidgets */,
+				025E92632F3025AC001BA468 /* Frameworks */,
+				A1400003000000000000001 /* Products */,
+				025E92A22F306AE6001BA468 /* Jersey15-Regular.ttf */,
+			);
+			sourceTree = "<group>";
+		};
+		A1400002000000000000001 /* Lock In */ = {
+			isa = PBXGroup;
+			children = (
+				0273A69C2F2EBA000092EEB2 /* background-garden.gif */,
+				A1100001000000000000001 /* LockInApp.swift */,
+				A1400004000000000000001 /* Managers */,
+				A1400005000000000000001 /* AppIntents */,
+				A1400006000000000000001 /* Views */,
+				A1100011000000000000001 /* Assets.xcassets */,
+				A1100013000000000000001 /* Info.plist */,
+				A1400007000000000000001 /* Preview Content */,
+			);
+			path = "Lock In";
+			sourceTree = "<group>";
+		};
+		A1400003000000000000001 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				A1200001000000000000001 /* Lock In.app */,
+				025E92622F3025AC001BA468 /* LockInWidgetsExtension.appex */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		A1400004000000000000001 /* Managers */ = {
+			isa = PBXGroup;
+			children = (
+				025E929C2F306906001BA468 /* GardenManager.swift */,
+				025E929D2F306906001BA468 /* GardenTheme.swift */,
+				0273A68A2F2EA9360092EEB2 /* Task.swift */,
+				0273A68B2F2EA9360092EEB2 /* TaskManager.swift */,
+				A1100002000000000000001 /* WalkingProgressManager.swift */,
+				A1100003000000000000001 /* GrowthEngine.swift */,
+				A1100004000000000000001 /* GardenState.swift */,
+			);
+			path = Managers;
+			sourceTree = "<group>";
+		};
+		A1400005000000000000001 /* AppIntents */ = {
+			isa = PBXGroup;
+			children = (
+				A1100010000000000000001 /* GardenReminderIntent.swift */,
+			);
+			path = AppIntents;
+			sourceTree = "<group>";
+		};
+		A1400006000000000000001 /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				025E92A52F306E38001BA468 /* PixelButton.swift */,
+				025E92A62F306E38001BA468 /* PixelFont.swift */,
+				025E92A72F306E38001BA468 /* PixelTimerDisplay.swift */,
+				025E92A02F306917001BA468 /* GardenScene.swift */,
+				025E92872F302BBA001BA468 /* StatsView.swift */,
+				0273A6982F2EB8240092EEB2 /* AnimatedGIFView.swift */,
+				0273A6922F2EB61F0092EEB2 /* TaskFormView.swift */,
+				0273A68E2F2EA9410092EEB2 /* TaskDetailView.swift */,
+				0273A68F2F2EA9410092EEB2 /* TaskListView.swift */,
+				A1100005000000000000001 /* WalkingTab.swift */,
+				A1100006000000000000001 /* StatsTab.swift */,
+				A1100007000000000000001 /* GardenView.swift */,
+				A1100008000000000000001 /* PixelArtUtilities.swift */,
+				A1100009000000000000001 /* SetupInstructionsView.swift */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		A1400007000000000000001 /* Preview Content */ = {
+			isa = PBXGroup;
+			children = (
+				A1100012000000000000001 /* Preview Assets.xcassets */,
+			);
+			path = "Preview Content";
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		025E92612F3025AC001BA468 /* LockInWidgetsExtension */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 025E927A2F3025AE001BA468 /* Build configuration list for PBXNativeTarget "LockInWidgetsExtension" */;
+			buildPhases = (
+				025E925E2F3025AC001BA468 /* Sources */,
+				025E925F2F3025AC001BA468 /* Frameworks */,
+				025E92602F3025AC001BA468 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			fileSystemSynchronizedGroups = (
+				025E92682F3025AC001BA468 /* LockInWidgets */,
+			);
+			name = LockInWidgetsExtension;
+			packageProductDependencies = (
+			);
+			productName = LockInWidgetsExtension;
+			productReference = 025E92622F3025AC001BA468 /* LockInWidgetsExtension.appex */;
+			productType = "com.apple.product-type.app-extension";
+		};
+		A1500001000000000000001 /* Lock In */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = A1600001000000000000001 /* Build configuration list for PBXNativeTarget "Lock In" */;
+			buildPhases = (
+				A1700001000000000000001 /* Sources */,
+				A1300001000000000000001 /* Frameworks */,
+				A1800001000000000000001 /* Resources */,
+				025E927D2F3025AE001BA468 /* Embed Foundation Extensions */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				025E92772F3025AE001BA468 /* PBXTargetDependency */,
+			);
+			name = "Lock In";
+			productName = "Lock In";
+			productReference = A1200001000000000000001 /* Lock In.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		A1900001000000000000001 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 2620;
+				LastUpgradeCheck = 1500;
+				TargetAttributes = {
+					025E92612F3025AC001BA468 = {
+						CreatedOnToolsVersion = 26.2;
+					};
+					A1500001000000000000001 = {
+						CreatedOnToolsVersion = 15.0;
+					};
+				};
+			};
+			buildConfigurationList = A1A00001000000000000001 /* Build configuration list for PBXProject "Lock In" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = A1400001000000000000001;
+			productRefGroup = A1400003000000000000001 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				A1500001000000000000001 /* Lock In */,
+				025E92612F3025AC001BA468 /* LockInWidgetsExtension */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		025E92602F3025AC001BA468 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				025E92A32F306AE6001BA468 /* Jersey15-Regular.ttf in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		A1800001000000000000001 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				A1000012000000000000001 /* Preview Assets.xcassets in Resources */,
+				A1000011000000000000001 /* Assets.xcassets in Resources */,
+				0273A69D2F2EBA000092EEB2 /* background-garden.gif in Resources */,
+				025E92A42F306AE6001BA468 /* Jersey15-Regular.ttf in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		025E925E2F3025AC001BA468 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				025E92842F30272B001BA468 /* PixelArtUtilities.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		A1700001000000000000001 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				A1000001000000000000001 /* LockInApp.swift in Sources */,
+				025E929E2F306906001BA468 /* GardenTheme.swift in Sources */,
+				025E929F2F306906001BA468 /* GardenManager.swift in Sources */,
+				A1000002000000000000001 /* WalkingProgressManager.swift in Sources */,
+				025E92A82F306E38001BA468 /* PixelFont.swift in Sources */,
+				025E92A92F306E38001BA468 /* PixelButton.swift in Sources */,
+				025E92AA2F306E38001BA468 /* PixelTimerDisplay.swift in Sources */,
+				A1000003000000000000001 /* GrowthEngine.swift in Sources */,
+				A1000004000000000000001 /* GardenState.swift in Sources */,
+				0273A6992F2EB8240092EEB2 /* AnimatedGIFView.swift in Sources */,
+				A1000005000000000000001 /* WalkingTab.swift in Sources */,
+				A1000006000000000000001 /* StatsTab.swift in Sources */,
+				025E92A12F306917001BA468 /* GardenScene.swift in Sources */,
+				025E92882F302BBA001BA468 /* StatsView.swift in Sources */,
+				A1000007000000000000001 /* GardenView.swift in Sources */,
+				0273A6902F2EA9410092EEB2 /* TaskListView.swift in Sources */,
+				0273A6912F2EA9410092EEB2 /* TaskDetailView.swift in Sources */,
+				A1000008000000000000001 /* PixelArtUtilities.swift in Sources */,
+				A1000009000000000000001 /* SetupInstructionsView.swift in Sources */,
+				0273A6932F2EB61F0092EEB2 /* TaskFormView.swift in Sources */,
+				0273A68C2F2EA9360092EEB2 /* Task.swift in Sources */,
+				0273A68D2F2EA9360092EEB2 /* TaskManager.swift in Sources */,
+				A1000010000000000000001 /* GardenReminderIntent.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		025E92772F3025AE001BA468 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 025E92612F3025AC001BA468 /* LockInWidgetsExtension */;
+			targetProxy = 025E92762F3025AE001BA468 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		025E927B2F3025AE001BA468 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				ASSETCATALOG_COMPILER_WIDGET_BACKGROUND_COLOR_NAME = WidgetBackground;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 4M59F2QCFZ;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = LockInWidgets/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = LockInWidgets;
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				IPHONEOS_DEPLOYMENT_TARGET = 26.2;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "com.yourcompany.Lock-In.LockInWidgets";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SKIP_INSTALL = YES;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		025E927C2F3025AE001BA468 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				ASSETCATALOG_COMPILER_WIDGET_BACKGROUND_COLOR_NAME = WidgetBackground;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 4M59F2QCFZ;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = LockInWidgets/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = LockInWidgets;
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				IPHONEOS_DEPLOYMENT_TARGET = 26.2;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "com.yourcompany.Lock-In.LockInWidgets";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SKIP_INSTALL = YES;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		A1B00001000000000000001 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		A1B00002000000000000001 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		A1B00003000000000000001 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = "";
+				"ASSETCATALOG_COMPILER_APPICON_NAME[sdk=iphoneos*]" = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				ASSETCATALOG_COMPILER_INCLUDE_ALL_APPICON_ASSETS = YES;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_ASSET_PATHS = "\"Lock In/Preview Content\"";
+				DEVELOPMENT_TEAM = 4M59F2QCFZ;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = "Lock In/Info.plist";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				IPHONEOS_DEPLOYMENT_TARGET = 26.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "com.yourcompany.Lock-In";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		A1B00004000000000000001 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = "";
+				"ASSETCATALOG_COMPILER_APPICON_NAME[sdk=iphoneos*]" = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				ASSETCATALOG_COMPILER_INCLUDE_ALL_APPICON_ASSETS = YES;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_ASSET_PATHS = "\"Lock In/Preview Content\"";
+				DEVELOPMENT_TEAM = 4M59F2QCFZ;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = "Lock In/Info.plist";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				IPHONEOS_DEPLOYMENT_TARGET = 26.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "com.yourcompany.Lock-In";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		025E927A2F3025AE001BA468 /* Build configuration list for PBXNativeTarget "LockInWidgetsExtension" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				025E927B2F3025AE001BA468 /* Debug */,
+				025E927C2F3025AE001BA468 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		A1600001000000000000001 /* Build configuration list for PBXNativeTarget "Lock In" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				A1B00003000000000000001 /* Debug */,
+				A1B00004000000000000001 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		A1A00001000000000000001 /* Build configuration list for PBXProject "Lock In" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				A1B00001000000000000001 /* Debug */,
+				A1B00002000000000000001 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = A1900001000000000000001 /* Project object */;
+}

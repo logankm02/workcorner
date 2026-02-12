@@ -1,0 +1,62 @@
+{
+  "images" : [
+    {
+      "filename" : "Gemini_Generated_Image_p9b5vqp9b5vqp9b5_5_40x40.png",
+      "idiom" : "iphone",
+      "scale" : "2x",
+      "size" : "20x20"
+    },
+    {
+      "filename" : "Gemini_Generated_Image_p9b5vqp9b5vqp9b5_6_60x60.png",
+      "idiom" : "iphone",
+      "scale" : "3x",
+      "size" : "20x20"
+    },
+    {
+      "filename" : "Gemini_Generated_Image_p9b5vqp9b5vqp9b5_7_58x58.png",
+      "idiom" : "iphone",
+      "scale" : "2x",
+      "size" : "29x29"
+    },
+    {
+      "filename" : "Gemini_Generated_Image_p9b5vqp9b5vqp9b5_8_87x87.png",
+      "idiom" : "iphone",
+      "scale" : "3x",
+      "size" : "29x29"
+    },
+    {
+      "filename" : "Gemini_Generated_Image_p9b5vqp9b5vqp9b5_3_80x80.png",
+      "idiom" : "iphone",
+      "scale" : "2x",
+      "size" : "40x40"
+    },
+    {
+      "filename" : "Gemini_Generated_Image_p9b5vqp9b5vqp9b5_4_120x120.png",
+      "idiom" : "iphone",
+      "scale" : "3x",
+      "size" : "40x40"
+    },
+    {
+      "filename" : "Gemini_Generated_Image_p9b5vqp9b5vqp9b5_1_120x120.png",
+      "idiom" : "iphone",
+      "scale" : "2x",
+      "size" : "60x60"
+    },
+    {
+      "filename" : "Gemini_Generated_Image_p9b5vqp9b5vqp9b5_2_180x180.png",
+      "idiom" : "iphone",
+      "scale" : "3x",
+      "size" : "60x60"
+    },
+    {
+      "filename" : "Gemini_Generated_Image_p9b5vqp9b5vqp9b5_1024x1024.png",
+      "idiom" : "ios-marketing",
+      "scale" : "1x",
+      "size" : "1024x1024"
+    }
+  ],
+  "info" : {
+    "author" : "xcode",
+    "version" : 1
+  }
+}
